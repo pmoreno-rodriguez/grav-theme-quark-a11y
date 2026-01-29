@@ -29,11 +29,11 @@ Additionally, the **Spectre.css** framework has been updated to version **0.5.9*
   * Text Modular view template `text.md`
   * Note: Gallery Modular view template `gallery.md` only works in concert with premium plugin [Lightbox Gallery](https://getgrav.org/premium/lightbox-gallery/docs)
 
-# Installation
+## Installation
 
 Installing Quark-A11y can be done in two ways. The **GPM (Grav Package Manager)** method is the quickest and easiest, but you can also install it manually using a zip file. 
 
-## GPM Installation (Preferred)
+### GPM Installation (Preferred)
 
 The simplest way to install this theme is via the [Grav Package Manager (GPM)](http://learn.getgrav.org/advanced/grav-gpm) through your system's Terminal (also called the command line).  From the root of your Grav install type:
 
@@ -41,13 +41,24 @@ The simplest way to install this theme is via the [Grav Package Manager (GPM)](h
 
 This will install the Quark-A11y theme into your `/user/themes` directory within Grav. Its files can be found under `/your/site/grav/user/themes/quark-a11y`.
 
-## Manual Installation
+### Manual Installation
 
 To install this theme, just download the zip version of this repository and unzip it under `/your/site/grav/user/themes`. Then, rename the folder to `quark-a11y`. You can find these files either on [GitHub](https://github.com/pmoreno-rodriguez/grav-theme-quark-a11y) or via [GetGrav.org](http://getgrav.org/downloads/themes).
 
 You should now have all the theme files under
 
     /your/site/grav/user/themes/quark-a11y
+
+### Post Installation
+
+Enable the **Quark-A11y** theme, either via the Admin plugin at admin/themes or in the system.yaml file under pages.theme.
+
+```
+pages:
+  theme: quark-a11y
+```
+
+Do not directly edit the quark-a11y.yaml file found in the theme folder. Copy the quark-a11y.yaml file to user/config/themes and edit the new file there.
 
 ## Default Options
 
@@ -152,10 +163,18 @@ The text box provides a single option to control if any image found in the page 
 image_align: right
 ```
 
-# Demo page
+## Demo page
 
 [https://quark-a11y.pmdesign.dev](https://quark-a11y.pmdesign.dev)
 
-# Documentation 
+## Documentation 
 
 You can read extra documentation of Quark-A11y Theme at [https://pmoreno-rodriguez.github.io/#/./gravthemes/quark-a11y/index](https://pmoreno-rodriguez.github.io/#/./gravthemes/quark-a11y/index). This is [Spanish document site for Quark-A11y Theme](https://pmdesign.dev/temas/quark-a11y)
+
+## ☕ Support This Project
+If you find this project useful and would like to support its development,
+you can buy me a coffee on Ko-fi:
+
+👉 **[Support me on Ko-fi](https://ko-fi.com/pmoreno)**
+
+Thank you for supporting open-source software! 🙌
