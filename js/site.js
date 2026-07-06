@@ -47,10 +47,22 @@ jQuery(document).ready(function($){
     });
 
     // Responsive Menu
-    $('#toggle').click(function () {
-        $(this).toggleClass('active');
+    var $toggle = $('#toggle');
+    var toggleMenu = function () {
+        $toggle.toggleClass('active');
         $('#overlay').toggleClass('open');
         $('body').toggleClass('mobile-nav-open');
+        $toggle.attr('aria-expanded', $toggle.hasClass('active').toString());
+    };
+    
+    $toggle.on('click', toggleMenu);
+    
+    // Keyboard support for menu toggle (Enter and Space)
+    $toggle.on('keydown', function(e) {
+        if (e.key === ' ' || e.key === 'Enter') {
+            e.preventDefault();
+            toggleMenu();
+        }
     });
 
     // Tree Menu
