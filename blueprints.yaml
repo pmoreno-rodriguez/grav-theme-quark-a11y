@@ -1,7 +1,7 @@
 name: Quark-A11y
 slug: quark-a11y
 type: theme
-version: 1.1.2
+version: 1.2.0
 description: Quark theme with accessibility improvements
 icon: microchip
 author:
@@ -18,6 +18,11 @@ license: MIT
 
 dependencies:
   - { name: grav, version: '>=1.7.8' }
+
+compatibility:
+  grav:
+    - '1.7'
+    - '2.0'
 
 form:
   validation: loose
